@@ -1,0 +1,111 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+.profile-img {
+  width: 200px;
+  height: auto;
+  border-radius: 50%; 
+  border: 5px solid #3498db; 
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2); 
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #7fbdf0;
+    color: #333;
+}
+
+
+header {
+    background-color: #123f92;
+    color: #fff;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+}
+
+header p {
+    font-size: 1.2rem;
+    margin: 10px 0;
+}
+
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: #c00524;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+
+section {
+    padding: 40px 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #2c3e50;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 5px;
+}
+
+
+.project {
+    margin-bottom: 20px;
+}
+
+
+.skills-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skills-list li {
+    background-color: #6550db;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+
+#contact a {
+    color: #2980b9;
+    text-decoration: none;
+}
+
+#contact a:hover {
+    text-decoration: underline;
+}
+
+
+footer {
+    text-align: center;
+    background-color: #ecf0f1;
+    padding: 20px;
+    color: #555;
+    margin-top: 40px;
+}
